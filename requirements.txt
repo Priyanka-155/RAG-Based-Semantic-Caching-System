@@ -1,0 +1,21 @@
+﻿
+# Core numerical computing
+numpy==2.5.5
+
+# PDF processing
+pypdf==7.4.0
+
+# Embeddings
+sentence-transformers==6.3.0
+
+# Vector similarity search
+faiss-cpu==1.16.1
+
+# Redis semantic caching
+redis==8.2.1
+
+# Environment variables
+python-dotenv==1.2.4
+
+# Gemini API
+google-genai==3.12.0
